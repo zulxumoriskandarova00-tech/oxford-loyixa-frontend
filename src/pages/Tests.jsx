@@ -325,7 +325,7 @@ const Tests = () => {
           {/* Questions list */}
           <div className="space-y-6">
             {activeQuestions.map((q, qIndex) => {
-              const qIdStr = (q._id || q.id).toString();
+             const qIdStr = String(q?._id || q?.id || qIndex);
               return (
                 <div key={qIdStr} className="bg-white dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 shadow-sm backdrop-blur-xl space-y-4">
                   <div className="flex items-start gap-3">
